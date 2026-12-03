@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T17:28:39.706195+00:00",
+  "generated_at": "2026-12-03T17:42:38.311520+00:00",
   "form_note": "Bentuk produk disalin dari label form yang tersimpan pada data MEVO, misalnya Biji kopi mentah, Biji kopi sangrai, atau Kopi bubuk. Nilai Tidak disebut berarti arsip belum memiliki label bentuk.",
   "currency_note": "Harga dalam IDR tetap IDR. Mata uang lain ditampilkan terpisah tanpa konversi.",
   "period_note": "Kuartal berasal dari tanggal terbit sumber bila tersedia; selain itu dari tanggal listing diamati MEVO. Ini bukan tanggal transaksi.",
   "normalization_note": "Harga kemasan dinormalisasi ke 1 kg. Nilai IDR bulat 100–999 dibaca sebagai ribuan (contoh 150 menjadi Rp150.000) sesuai konvensi sumber MEVO.",
   "totals": {
     "listings": 2866,
-    "groups": 54,
+    "groups": 53,
     "types": {
       "Arabika": 2181,
       "Robusta": 685
@@ -463,7 +463,7 @@
       "process": "Semi-washed",
       "period": "Q4 2026",
       "currency": "IDR",
-      "listing_count": 12,
+      "listing_count": 14,
       "source_count": 3,
       "median_price_per_kg": 101000.0,
       "minimum_price_per_kg": 35000.0,
@@ -495,11 +495,11 @@
       "process": "Tidak disebut",
       "period": "Q4 2026",
       "currency": "IDR",
-      "listing_count": 5,
+      "listing_count": 2,
       "source_count": 1,
-      "median_price_per_kg": 101000.0,
-      "minimum_price_per_kg": 68000.0,
-      "maximum_price_per_kg": 115000.0,
+      "median_price_per_kg": 88000.0,
+      "minimum_price_per_kg": 75000.0,
+      "maximum_price_per_kg": 101000.0,
       "source_urls": [
         "https://kopen.id/produk/"
       ]
@@ -526,7 +526,7 @@
       "process": "Washed (Fullwashed)",
       "period": "Q4 2026",
       "currency": "IDR",
-      "listing_count": 23,
+      "listing_count": 24,
       "source_count": 4,
       "median_price_per_kg": 174000.0,
       "minimum_price_per_kg": 111000.0,
@@ -605,7 +605,7 @@
       "process": "Semi-washed",
       "period": "Q4 2026",
       "currency": "IDR",
-      "listing_count": 13,
+      "listing_count": 14,
       "source_count": 1,
       "median_price_per_kg": 310000.0,
       "minimum_price_per_kg": 268000.0,
@@ -620,14 +620,13 @@
       "process": "Washed (Fullwashed)",
       "period": "Q4 2026",
       "currency": "IDR",
-      "listing_count": 4,
-      "source_count": 2,
+      "listing_count": 3,
+      "source_count": 1,
       "median_price_per_kg": 1177625.0,
-      "minimum_price_per_kg": 268000.0,
+      "minimum_price_per_kg": 1177625.0,
       "maximum_price_per_kg": 1177625.0,
       "source_urls": [
-        "https://berkopi.com/",
-        "https://kopibara.id/"
+        "https://berkopi.com/"
       ]
     },
     {
@@ -668,8 +667,8 @@
       "currency": "IDR",
       "listing_count": 4,
       "source_count": 1,
-      "median_price_per_kg": 500000.0,
-      "minimum_price_per_kg": 100000.0,
+      "median_price_per_kg": 3200000.0,
+      "minimum_price_per_kg": 500000.0,
       "maximum_price_per_kg": 5900000.0,
       "source_urls": [
         "https://kopen.id/produk/"
@@ -681,7 +680,7 @@
       "process": "Wine",
       "period": "Q4 2026",
       "currency": "IDR",
-      "listing_count": 3,
+      "listing_count": 4,
       "source_count": 1,
       "median_price_per_kg": 100000.0,
       "minimum_price_per_kg": 100000.0,
@@ -696,11 +695,11 @@
       "process": "Tidak disebut",
       "period": "Q4 2026",
       "currency": "IDR",
-      "listing_count": 9,
+      "listing_count": 8,
       "source_count": 1,
-      "median_price_per_kg": 280000.0,
+      "median_price_per_kg": 262000.0,
       "minimum_price_per_kg": 195000.0,
-      "maximum_price_per_kg": 5900000.0,
+      "maximum_price_per_kg": 385000.0,
       "source_urls": [
         "https://kopen.id/produk/"
       ]
@@ -805,25 +804,10 @@
     {
       "type": "Robusta",
       "form": "Kopi instan/kemasan",
-      "process": "Tidak disebut",
-      "period": "Q4 2026",
-      "currency": "IDR",
-      "listing_count": 1,
-      "source_count": 1,
-      "median_price_per_kg": 70000.0,
-      "minimum_price_per_kg": 70000.0,
-      "maximum_price_per_kg": 70000.0,
-      "source_urls": [
-        "https://kopen.id/produk/"
-      ]
-    },
-    {
-      "type": "Robusta",
-      "form": "Kopi instan/kemasan",
       "process": "Wine",
       "period": "Q4 2026",
       "currency": "IDR",
-      "listing_count": 3,
+      "listing_count": 4,
       "source_count": 1,
       "median_price_per_kg": 70000.0,
       "minimum_price_per_kg": 70000.0,
@@ -850,6 +834,29 @@
     }
   ],
   "listings": [
+    {
+      "observation_id": "2bf7869e9cfe23efe8555b02b8424316c8155ad4fbc3d5d7fbd711699aa3135b",
+      "type": "Robusta",
+      "form": "Kopi instan/kemasan",
+      "process": "Wine",
+      "period": "Q4 2026",
+      "date": "2026-12-03",
+      "date_basis": "Tanggal diamati MEVO",
+      "currency": "IDR",
+      "original_price": 7000.0,
+      "price_per_package": 7000.0,
+      "package_size": {
+        "amount": 100.0,
+        "unit": "ml"
+      },
+      "price_per_kg": 70000.0,
+      "scale_100_to_999_applied": false,
+      "product": "Kopi Celup Robusta 3in1",
+      "source": "KOPEN",
+      "source_url": "https://kopen.id/produk/",
+      "product_url": "https://kopen.id/product/kopi-celup-robusta-3in1",
+      "quality_status": null
+    },
     {
       "observation_id": "e78ebe19acd3b7907e85597f43c54ccc1983950f377b90f648bf6a70904a5d4b",
       "type": "Robusta",
@@ -917,29 +924,6 @@
       "source": "Kopi Toraja Arabika Green Bean 1 Kg",
       "source_url": "https://www.jualkopitoraja.com/",
       "product_url": "https://jualkopitoraja.com",
-      "quality_status": null
-    },
-    {
-      "observation_id": "2bf7869e9cfe23efe8555b02b8424316c8155ad4fbc3d5d7fbd711699aa3135b",
-      "type": "Robusta",
-      "form": "Kopi instan/kemasan",
-      "process": "Tidak disebut",
-      "period": "Q4 2026",
-      "date": "2026-12-03",
-      "date_basis": "Tanggal diamati MEVO",
-      "currency": "IDR",
-      "original_price": 7000.0,
-      "price_per_package": 7000.0,
-      "package_size": {
-        "amount": 100.0,
-        "unit": "ml"
-      },
-      "price_per_kg": 70000.0,
-      "scale_100_to_999_applied": false,
-      "product": "Kopi Celup Robusta 3in1",
-      "source": "KOPEN",
-      "source_url": "https://kopen.id/produk/",
-      "product_url": "https://kopen.id/product/kopi-celup-robusta-3in1",
       "quality_status": null
     },
     {
@@ -1610,6 +1594,29 @@
       "quality_status": null
     },
     {
+      "observation_id": "fe7b16f06ab32cf5cc0e0a4693a201f67e7563e0687f988e540a43f9c575d785",
+      "type": "Arabika",
+      "form": "Kopi instan/kemasan",
+      "process": "Wine",
+      "period": "Q4 2026",
+      "date": "2026-12-03",
+      "date_basis": "Tanggal diamati MEVO",
+      "currency": "IDR",
+      "original_price": 10000.0,
+      "price_per_package": 10000.0,
+      "package_size": {
+        "amount": 100.0,
+        "unit": "ml"
+      },
+      "price_per_kg": 100000.0,
+      "scale_100_to_999_applied": false,
+      "product": "Kopi Celup Arabika 2in1",
+      "source": "KOPEN",
+      "source_url": "https://kopen.id/produk/",
+      "product_url": "https://kopen.id/product/kopi-celup-arabika-2in1",
+      "quality_status": null
+    },
+    {
       "observation_id": "8693e02d592e1fd86b61df129354533ecac1a9549dc0dbed134e4440b58a3e03",
       "type": "Arabika",
       "form": "Biji kopi mentah",
@@ -1817,6 +1824,29 @@
       "quality_status": null
     },
     {
+      "observation_id": "2f06250e4d77b80f2bc1cc903181bb292876e6a7838154307218da037b3a6aec",
+      "type": "Arabika",
+      "form": "Biji kopi mentah",
+      "process": "Washed (Fullwashed)",
+      "period": "Q4 2026",
+      "date": "2026-12-03",
+      "date_basis": "Tanggal diamati MEVO",
+      "currency": "IDR",
+      "original_price": 111000.0,
+      "price_per_package": 111000.0,
+      "package_size": {
+        "amount": 1000.0,
+        "unit": "g"
+      },
+      "price_per_kg": 111000.0,
+      "scale_100_to_999_applied": false,
+      "product": "Green Bean Arabika Temanggung 1kg",
+      "source": "KOPEN",
+      "source_url": "https://kopen.id/produk/",
+      "product_url": "https://kopen.id/product/green-bean-arabika-temanggung",
+      "quality_status": null
+    },
+    {
       "observation_id": "68d6df4d2990df4ac3337c3e76274c8690e7ad0a9617704489004763e1e7ba94",
       "type": "Arabika",
       "form": "Biji kopi mentah",
@@ -1909,29 +1939,6 @@
       "quality_status": null
     },
     {
-      "observation_id": "3882798041d675a3576dbf5c9123656b22bc32159edaf07bb42cc463274a598f",
-      "type": "Arabika",
-      "form": "Biji kopi sangrai",
-      "process": "Washed (Fullwashed)",
-      "period": "Q4 2026",
-      "date": "2026-12-03",
-      "date_basis": "Tanggal diamati MEVO",
-      "currency": "IDR",
-      "original_price": 268000.0,
-      "price_per_package": 268000.0,
-      "package_size": {
-        "amount": 1000.0,
-        "unit": "g"
-      },
-      "price_per_kg": 268000.0,
-      "scale_100_to_999_applied": false,
-      "product": "Arabica Jambi Kerinci 1kg",
-      "source": "Kopibara.id - Jual Kopi Arabica & Robusta Kualitas Premium",
-      "source_url": "https://kopibara.id/",
-      "product_url": "https://kopibara.id/produk/arabica-jambi-kerinci-1kg",
-      "quality_status": null
-    },
-    {
       "observation_id": "2c64ea316e7abdcac9aa12f41dbc07bc8623284b99eb1c84507b21e1fa704f42",
       "type": "Arabika",
       "form": "Kopi instan/kemasan",
@@ -1952,29 +1959,6 @@
       "source": "KOPEN",
       "source_url": "https://kopen.id/produk/",
       "product_url": "https://kopen.id/product/kopi-bubuk-sachet",
-      "quality_status": null
-    },
-    {
-      "observation_id": "fe7b16f06ab32cf5cc0e0a4693a201f67e7563e0687f988e540a43f9c575d785",
-      "type": "Arabika",
-      "form": "Kopi instan/kemasan",
-      "process": "Tidak disebut",
-      "period": "Q4 2026",
-      "date": "2026-12-03",
-      "date_basis": "Tanggal diamati MEVO",
-      "currency": "IDR",
-      "original_price": 10000.0,
-      "price_per_package": 10000.0,
-      "package_size": {
-        "amount": 100.0,
-        "unit": "ml"
-      },
-      "price_per_kg": 100000.0,
-      "scale_100_to_999_applied": false,
-      "product": "Kopi Celup Arabika 2in1",
-      "source": "KOPEN",
-      "source_url": "https://kopen.id/produk/",
-      "product_url": "https://kopen.id/product/kopi-celup-arabika-2in1",
       "quality_status": null
     },
     {
@@ -2737,29 +2721,6 @@
       "quality_status": null
     },
     {
-      "observation_id": "2f06250e4d77b80f2bc1cc903181bb292876e6a7838154307218da037b3a6aec",
-      "type": "Arabika",
-      "form": "Biji kopi mentah",
-      "process": "Tidak disebut",
-      "period": "Q4 2026",
-      "date": "2026-12-03",
-      "date_basis": "Tanggal diamati MEVO",
-      "currency": "IDR",
-      "original_price": 111000.0,
-      "price_per_package": 111000.0,
-      "package_size": {
-        "amount": 1000.0,
-        "unit": "g"
-      },
-      "price_per_kg": 111000.0,
-      "scale_100_to_999_applied": false,
-      "product": "Green Bean Arabika Temanggung 1kg",
-      "source": "KOPEN",
-      "source_url": "https://kopen.id/produk/",
-      "product_url": "https://kopen.id/product/green-bean-arabika-temanggung",
-      "quality_status": null
-    },
-    {
       "observation_id": "ea5ded53ac77b395a0c57a84e2cabcdb52884a863a21a6aa199e92fe62f4d268",
       "type": "Arabika",
       "form": "Biji kopi mentah",
@@ -2783,29 +2744,6 @@
       "quality_status": null
     },
     {
-      "observation_id": "619036f83e24340e95c9e872970ed78e2de59492d8f59ba3283cdb4188d81811",
-      "type": "Arabika",
-      "form": "Biji kopi mentah",
-      "process": "Tidak disebut",
-      "period": "Q4 2026",
-      "date": "2026-12-03",
-      "date_basis": "Tanggal diamati MEVO",
-      "currency": "IDR",
-      "original_price": 115000.0,
-      "price_per_package": 115000.0,
-      "package_size": {
-        "amount": 1000.0,
-        "unit": "g"
-      },
-      "price_per_kg": 115000.0,
-      "scale_100_to_999_applied": false,
-      "product": "Green Bean Arabika Gayo Peaberry 1kg",
-      "source": "KOPEN",
-      "source_url": "https://kopen.id/produk/",
-      "product_url": "https://kopen.id/product/green-bean-arabica-peaberry",
-      "quality_status": null
-    },
-    {
       "observation_id": "2ce4e7630c6bf515623f66aaea17bcb0305a136c95aba715cfa4c4c73429acdd",
       "type": "Arabika",
       "form": "Biji kopi mentah",
@@ -2826,29 +2764,6 @@
       "source": "KOPEN",
       "source_url": "https://kopen.id/produk/",
       "product_url": "https://kopen.id/product/green-bean-arabika-gayo",
-      "quality_status": null
-    },
-    {
-      "observation_id": "3e08d74106f3e0cc8fefe95efe0a4812796702b5d08bc2faaf4576fb880d0c06",
-      "type": "Arabika",
-      "form": "Biji kopi mentah",
-      "process": "Tidak disebut",
-      "period": "Q4 2026",
-      "date": "2026-12-03",
-      "date_basis": "Tanggal diamati MEVO",
-      "currency": "IDR",
-      "original_price": 68000.0,
-      "price_per_package": 68000.0,
-      "package_size": {
-        "amount": 1000.0,
-        "unit": "g"
-      },
-      "price_per_kg": 68000.0,
-      "scale_100_to_999_applied": false,
-      "product": "Green Bean Arabica Gayo Asalan 1kg",
-      "source": "KOPEN",
-      "source_url": "https://kopen.id/produk/",
-      "product_url": "https://kopen.id/product/green-bean-arabica-gayo-asalan",
       "quality_status": null
     },
     {
@@ -2992,7 +2907,7 @@
     {
       "observation_id": "de40f6d7086011d1e7b513afe21177af8d962da35399650de625be3fa7c18757",
       "type": "Arabika",
-      "form": "Produk kopi (bentuk belum disebut)",
+      "form": "Kopi instan/kemasan",
       "process": "Tidak disebut",
       "period": "Q4 2026",
       "date": "2026-12-03",
@@ -3148,6 +3063,75 @@
       "source": "KOPEN",
       "source_url": "https://kopen.id/produk/",
       "product_url": "https://kopen.id/product/gayo-pixel",
+      "quality_status": null
+    },
+    {
+      "observation_id": "619036f83e24340e95c9e872970ed78e2de59492d8f59ba3283cdb4188d81811",
+      "type": "Arabika",
+      "form": "Biji kopi mentah",
+      "process": "Semi-washed",
+      "period": "Q4 2026",
+      "date": "2026-12-03",
+      "date_basis": "Tanggal diamati MEVO",
+      "currency": "IDR",
+      "original_price": 115000.0,
+      "price_per_package": 115000.0,
+      "package_size": {
+        "amount": 1000.0,
+        "unit": "g"
+      },
+      "price_per_kg": 115000.0,
+      "scale_100_to_999_applied": false,
+      "product": "Green Bean Arabika Gayo Peaberry 1kg",
+      "source": "KOPEN",
+      "source_url": "https://kopen.id/produk/",
+      "product_url": "https://kopen.id/product/green-bean-arabica-peaberry",
+      "quality_status": null
+    },
+    {
+      "observation_id": "3e08d74106f3e0cc8fefe95efe0a4812796702b5d08bc2faaf4576fb880d0c06",
+      "type": "Arabika",
+      "form": "Biji kopi mentah",
+      "process": "Semi-washed",
+      "period": "Q4 2026",
+      "date": "2026-12-03",
+      "date_basis": "Tanggal diamati MEVO",
+      "currency": "IDR",
+      "original_price": 68000.0,
+      "price_per_package": 68000.0,
+      "package_size": {
+        "amount": 1000.0,
+        "unit": "g"
+      },
+      "price_per_kg": 68000.0,
+      "scale_100_to_999_applied": false,
+      "product": "Green Bean Arabica Gayo Asalan 1kg",
+      "source": "KOPEN",
+      "source_url": "https://kopen.id/produk/",
+      "product_url": "https://kopen.id/product/green-bean-arabica-gayo-asalan",
+      "quality_status": null
+    },
+    {
+      "observation_id": "3882798041d675a3576dbf5c9123656b22bc32159edaf07bb42cc463274a598f",
+      "type": "Arabika",
+      "form": "Biji kopi sangrai",
+      "process": "Semi-washed",
+      "period": "Q4 2026",
+      "date": "2026-12-03",
+      "date_basis": "Tanggal diamati MEVO",
+      "currency": "IDR",
+      "original_price": 268000.0,
+      "price_per_package": 268000.0,
+      "package_size": {
+        "amount": 1000.0,
+        "unit": "g"
+      },
+      "price_per_kg": 268000.0,
+      "scale_100_to_999_applied": false,
+      "product": "Arabica Jambi Kerinci 1kg",
+      "source": "Kopibara.id - Jual Kopi Arabica & Robusta Kualitas Premium",
+      "source_url": "https://kopibara.id/",
+      "product_url": "https://kopibara.id/produk/arabica-jambi-kerinci-1kg",
       "quality_status": null
     },
     {
