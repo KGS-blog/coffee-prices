@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-03T17:46:51.925Z",
+  "lastUpdated": "2026-12-03T19:12:10.193Z",
   "source": "Yahoo Finance + open.er-api.com",
   "arabica": {
     "symbol": "KC=F",
-    "price": 271.8,
+    "price": 270.6,
     "previousClose": 266.6,
-    "change": 5.2,
-    "changePercent": 1.95,
+    "change": 4,
+    "changePercent": 1.5,
     "currency": "USX",
-    "timestamp": "2026-12-03T17:46:51.677Z",
+    "timestamp": "2026-12-03T19:12:09.886Z",
     "unit": "cents/lb"
   },
   "robusta": {
@@ -22,6 +22,6 @@
     "to": "IDR",
     "rate": 18429,
     "source": "open.er-api.com",
-    "timestamp": "2026-12-03T17:46:51.925Z"
+    "timestamp": "2026-12-03T19:12:10.193Z"
   }
 }
