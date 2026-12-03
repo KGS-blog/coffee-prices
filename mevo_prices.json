@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T17:42:38.311520+00:00",
+  "generated_at": "2026-12-03T17:46:35.943140+00:00",
   "form_note": "Bentuk produk disalin dari label form yang tersimpan pada data MEVO, misalnya Biji kopi mentah, Biji kopi sangrai, atau Kopi bubuk. Nilai Tidak disebut berarti arsip belum memiliki label bentuk.",
   "currency_note": "Harga dalam IDR tetap IDR. Mata uang lain ditampilkan terpisah tanpa konversi.",
   "period_note": "Kuartal berasal dari tanggal terbit sumber bila tersedia; selain itu dari tanggal listing diamati MEVO. Ini bukan tanggal transaksi.",
